@@ -11,4 +11,8 @@
     "nombre": "AppleSkin",
     "archivo": "appleskin-neoforge-mc1.21-3.0.9.jar"
   }
+  {
+    "nombre": "Mezz Config",
+    "archivo": "mezz_config-0.6.10-neoforge.jar"
+  }
 ]
