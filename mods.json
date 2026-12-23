@@ -1,14 +1,14 @@
 [
   {
     "nombre": "Jade",
-    "archivo": "Jade-1.21.9-NeoForge-20.0.5.jar"
+    "archivo": "Jade-1.21.1-NeoForge-15.10.6.jar"
   },
   {
     "nombre": "JEI",
-    "archivo": "jei-1.21.10-neoforge-26.3.0.31.jar"
+    "archivo": "jei-1.21.1-neoforge-19.76.1.484.jar"
   },
   {
     "nombre": "AppleSkin",
-    "archivo": "appleskin-neoforge-mc1.21.9-3.0.8.jar"
+    "archivo": "appleskin-neoforge-mc1.21-3.0.9.jar"
   }
 ]
