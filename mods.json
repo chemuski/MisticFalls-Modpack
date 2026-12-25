@@ -350,5 +350,73 @@
   {
     "nombre": "Sound Physics Remastered",
     "archivo": "sound-physics-remastered-neoforge-1.21.1-1.5.5.jar"
+  },
+  {
+    "nombre": "Architectury API",
+    "archivo": "architectury-13.0.12-neoforge.jar"
+  },
+  {
+    "nombre": "Cloth Config",
+    "archivo": "cloth-config-15.0.166-neoforge.jar"
+  },
+  {
+    "nombre": "Cerbons API",
+    "archivo": "CerbonsAPI-NeoForge-1.21-1.3.0.jar"
+  },
+  {  
+    "nombre": "Lithostitched",
+    "archivo": "lithostitched-1.8.1-neoforge-21.1.jar"
+  },
+  {
+    "nombre": "YUNG's API",
+    "archivo": "YungsApi-1.21.1-Forge-5.1.9-all.jar"
+  },
+  {
+    "nombre": "OctoLib",
+    "archivo": "OctoLib-NEOFORGE-0.6.3.3-1.21.jar"
+  },
+  {
+    "nombre": "Puzzles Lib",
+    "archivo": "puzzleslib-v21.1.66-mc1.21.1-neoforge.jar"
+  },
+  {
+    "nombre": "Collective",
+    "archivo": "collective-1.21.1-9.8.jar"
+  },
+  {
+    "nombre": "YACL",
+    "archivo": "yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar"
+  },
+  {
+    "nombre": "Fzzy Config",
+    "archivo": "fzzy_config-0.7.7+fix1+1.21.1-neoforge.jar"
+  },
+  {
+    "nombre": "Simply Tooltips",
+    "archivo": "SimplyTooltips-neoforge-0.1.5.jar"
+  },
+  {
+    "nombre": "Searchables",
+    "archivo": "Searchables-neoforge-1.21.1-1.0.2.jar"
+  },
+  {
+    "nombre": "Player Animator",
+    "archivo": "player-animation-lib-forge-2.0.4+1.21.1.jar"
+  },
+  {
+    "nombre": "Iron's Lib",
+    "archivo": "irons_lib-1.21.1-2.5.0.jar"
+  },
+  {
+    "nombre": "Sophisticated Core",
+    "archivo": "sophisticatedcore-1.21.1-1.5.52.2544.jar"
+  },
+  {
+    "nombre": "Fragmentum",
+    "archivo": "fragmentum-5.6.0-1.21.1-neoforge.jar"
+  },
+  {
+    "nombre": "Better Combat",
+    "archivo": "bettercombat-neoforge-2.4.0+1.21.1.jar"
   }
 ]
