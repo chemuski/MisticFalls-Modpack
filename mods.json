@@ -373,7 +373,7 @@
   },
   {
     "nombre": "Puzzles Lib",
-    "archivo": "puzzleslib-v21.1.66-mc1.21.1-neoforge.jar"
+    "archivo": "puzzleslib-v21.1.66-mc1.21.1+neoforge.jar"
   },
   {
     "nombre": "Collective",
@@ -385,7 +385,7 @@
   },
   {
     "nombre": "Fzzy Config",
-    "archivo": "fzzy_config-0.7.7+fix1+1.21.1-neoforge.jar"
+    "archivo": "fzzy_config-0.7.7+fix1+1.21+neoforge.jar"
   },
   {
     "nombre": "Simply Tooltips",
