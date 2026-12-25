@@ -14,5 +14,345 @@
   {
     "nombre": "Mezz Config",
     "archivo": "mezz_config-1.21.1-neoforge-0.7.6-standalone.jar"
+  },
+  {
+    "nombre": "Embeddium",
+    "archivo": "embeddium-1.0.15+mc1.21.1.jar"
+  },
+  {
+    "nombre": "FerriteCore",
+    "archivo": "ferritecore-7.0.3-neoforge.jar"
+  },
+  {
+    "nombre": "ModernFix",
+    "archivo": "modernfix-neoforge-5.29.0-mc1.21.1.jar"
+  },
+  {
+    "nombre": "Entity Culling",
+    "archivo": "entityculling-neoforge-1.12.3-mc1.21.1.jar"
+  },
+  {
+    "nombre": "ImmediatelyFast",
+    "archivo": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar"
+  },
+  {
+    "nombre": "Mouse Tweaks",
+    "archivo": "MouseTweaks-neoforge-mc1.21-2.26.1.jar"
+  },
+  {
+    "nombre": "Controlling",
+    "archivo": "Controlling-neoforge-1.21.1-19.0.7.jar"
+  },
+  {
+    "nombre": "Inventory Sorter",
+    "archivo": "inventorysorter-1.21-24.0.20.jar"
+  },
+  {
+    "nombre": "Better Achievements Rewards",
+    "archivo": "NeoForge1.21.1-BetterAchievementsRewards-1.4.2_projectid-1874450.jar"
+  },
+  {
+    "nombre": "Shulker Box Tooltip",
+    "archivo": "shulker-box-tooltip-1.1.11.jar"
+  },
+  {
+    "nombre": "Polymorph",
+    "archivo": "polymorph-neoforge-1.1.0+1.21.1.jar"
+  },
+  {
+    "nombre": "Nature's Compass",
+    "archivo": "NaturesCompass-1.21.1-3.4.0-neoforge.jar"
+  },
+  {
+    "nombre": "Explorer's Compass",
+    "archivo": "ExplorersCompass-1.21.1-3.4.0-neoforge.jar"
+  },
+  {
+    "nombre": "Iron's Spellbooks",
+    "archivo": "irons_spellbooks-1.21.1-3.16.5.jar"
+  },
+  {
+    "nombre": "Ars Nouveau",
+    "archivo": "ars_nouveau-1.21.1-5.14.0.jar"
+  },
+  {
+    "nombre": "Ars 'n Spells",
+    "archivo": "ars_n_spells-3.5.1.jar"
+  },
+  {
+    "nombre": "Ars Elemental",
+    "archivo": "ars_elemental-1.21.1-0.7.12.4.jar"
+  },
+  {
+    "nombre": "Ars Creo",
+    "archivo": "ars_creo-1.21.1-5.4.0.jar"
+  },
+  {
+    "nombre": "Ars Additions",
+    "archivo": "ars_additions-1.21.1-21.4.0.jar"
+  },
+  {
+    "nombre": "Iron's RPG Tweaks",
+    "archivo": "irons_rpg_tweaks-2.2.3.jar"
+  },
+  {
+    "nombre": "Better Spellcasting",
+    "archivo": "better_spellcasting-1.21.1-1.2.0.jar"
+  },
+  {
+    "nombre": "Curios API",
+    "archivo": "curios-neoforge-9.6.1-1.21.1.jar"
+  },
+  {
+    "nombre": "Better Weaponry",
+    "archivo": "better_weaponry-3.1.2-1.21.1-neoforge.jar"
+  },
+  {
+    "nombre": "Simply Swords",
+    "archivo": "simplyswords-neoforge-1.70.2-1.21.1.jar"
+  },
+  {
+    "nombre": "RPG Style More Weapons",
+    "archivo": "RPG_Style_More_Weapons_R_1.0.3_NeoForge_1.21.1.jar"
+  },
+  {
+    "nombre": "YUNG's Better Dungeons",
+    "archivo": "YungsBetterDungeons-1.21.1-NeoForge-5.1.4.jar"
+  },
+  {
+    "nombre": "YUNG's Better Strongholds",
+    "archivo": "YungsBetterStrongholds-1.21.1-NeoForge-5.1.3.jar"
+  },
+  {
+    "nombre": "YUNG's Better Mineshafts",
+    "archivo": "YungsBetterMineshafts-1.21.1-NeoForge-5.1.1.jar"
+  },
+  {
+    "nombre": "YUNG's Better Desert Temples",
+    "archivo": "YungsBetterDesertTemples-1.21.1-NeoForge-4.1.5.jar"
+  },
+  {
+    "nombre": "YUNG's Better Jungle Temples",
+    "archivo": "YungsBetterJungleTemples-1.21.1-NeoForge-3.1.2.jar"
+  },
+  {
+    "nombre": "YUNG's Better Ocean Monuments",
+    "archivo": "YungsBetterOceanMonuments-1.21.1-NeoForge-4.1.2.jar"
+  },
+  {
+    "nombre": "YUNG's Better Nether Fortresses",
+    "archivo": "YungsBetterNetherFortresses-1.21.1-NeoForge-3.1.5.jar"
+  },
+  {
+    "nombre": "YUNG's Better Witch Huts",
+    "archivo": "YungsBetterWitchHuts-1.21.1-NeoForge-4.1.1.jar"
+  },
+  {
+    "nombre": "YUNG's Better End Island",
+    "archivo": "YungsBetterEndIsland-1.21.1-NeoForge-3.1.2.jar"
+  },
+  {
+    "nombre": "Towns and Towers",
+    "archivo": "t_and_t-fabric-neoforge-1.13.11.jar"
+  },
+  {
+    "nombre": "ChoiceTheorem's Overhauled Villages",
+    "archivo": "neoforge-ctov-1.21.1-3.6.4.jar"
+  },
+  {
+    "nombre": "Structory",
+    "archivo": "Structory_26.2_v1.3.7.jar"
+  },
+  {
+    "nombre": "Structory Towers",
+    "archivo": "Structory_Towers_26.2_v1.0.17.jar"
+  },
+  {
+    "nombre": "Dungeons and Taverns",
+    "archivo": "dungeons-and-taverns-v4.4.4 [NeoForge].jar"
+  },
+  {
+    "nombre": "Terralith",
+    "archivo": "Terralith_1.21.x_v2.6.2.jar"
+  },
+  {
+    "nombre": "Regions Unexplored",
+    "archivo": "regions-unexplored-0.6.3-neoforge-21.1.jar"
+  },
+  {
+    "nombre": "Naturalist",
+    "archivo": "naturalist-2.0.7-neoforge-1.21.1.jar"
+  },
+  {
+    "nombre": "Critters and Companions",
+    "archivo": "crittersandcompanions-neoforge-1.21.1-2.7.1.jar"
+  },
+  {
+    "nombre": "Born in Chaos",
+    "archivo": "born_in_chaos_[Neoforge]_1.21.1_1.7.6.jar"
+  },
+  {
+    "nombre": "Friends & Foes",
+    "archivo": "friendsandfoes-neoforge-5.0.9-mc1.21.1.jar"
+  },
+  {
+    "nombre": "Ecologics",
+    "archivo": "Ecologics-NeoForge-1.21.1-2.3.12.jar"
+  },
+  {
+    "nombre": "Aquamirae",
+    "archivo": "aquamirae-neoforge-1.21.1-7.2.13.jar"
+  },
+  {
+    "nombre": "Bosses of Mass Destruction",
+    "archivo": "BOMD-NeoForge-1.21-1.3.3.jar"
+  },
+  {
+    "nombre": "Supplementaries",
+    "archivo": "supplementaries-1.21.1-4.1.8-neoforge.jar"
+  },
+  {
+    "nombre": "Amendments",
+    "archivo": "amendments-1.21-2.3.7-neoforge.jar"
+  },
+  {
+    "nombre": "Handcrafted",
+    "archivo": "handcrafted-neoforge-1.21.1-4.0.3.jar"
+  },
+  {
+    "nombre": "Another Furniture",
+    "archivo": "another_furniture-neoforge-4.0.3.jar"
+  },
+  {
+    "nombre": "Beautify",
+    "archivo": "beautify-neoforge-1.21.1-2.0.2.jar"
+  },
+  {
+    "nombre": "Chisel Chipped Integration",
+    "archivo": "chisel_chipped_integration-v1.3.9-1.21.1.jar"
+  },
+  {
+    "nombre": "Waystones",
+    "archivo": "waystones-neoforge-1.21.1-21.1.48.jar"
+  },
+  {
+    "nombre": "Lootr",
+    "archivo": "lootr-neoforge-1.21.1-1.11.38.128.jar"
+  },
+  {
+    "nombre": "Artifacts",
+    "archivo": "artifacts-neoforge-13.2.5.jar"
+  },
+  {
+    "nombre": "Relics",
+    "archivo": "relics-1.21.1-0.12.15.jar"
+  },
+  {
+    "nombre": "Traveler's Backpack",
+    "archivo": "travelersbackpack-neoforge-1.21.1-10.1.43.jar"
+  },
+  {
+    "nombre": "Sophisticated Backpacks",
+    "archivo": "sophisticatedbackpacks-1.21.1-3.26.27.2292.jar"
+  },
+  {
+    "nombre": "XP Tome",
+    "archivo": "xptome-1.21.1-2.4.jar"
+  },
+  {
+    "nombre": "Corpse",
+    "archivo": "corpse-neoforge-1.21.1-1.1.21.jar"
+  },
+  {
+    "nombre": "Campfire Spawn and Tweaks",
+    "archivo": "campfirespawnandtweaks-1.21.1-5.0.jar"
+  },
+  {
+    "nombre": "Comforts",
+    "archivo": "comforts-neoforge-9.0.5+1.21.1.jar"
+  },
+  {
+    "nombre": "Falling Leaves",
+    "archivo": "Falling Leaves-1.0.jar"
+  },
+  {
+    "nombre": "Farmer's Delight",
+    "archivo": "FarmersDelight-1.21.1-1.3.4.jar"
+  },
+  {
+    "nombre": "Chef's Delight",
+    "archivo": "chefsdelight-1.0.6.jar"
+  },
+  {
+    "nombre": "Ocean's Delight",
+    "archivo": "oceansdelight-neoforge-1.0.4-1.21.1.jar"
+  },
+  {
+    "nombre": "End's Delight",
+    "archivo": "ends_delight-2.6.1+neoforge.1.21.1.jar"
+  },
+  {
+    "nombre": "My Nether's Delight",
+    "archivo": "MyNethersDelight-1.21.1-1.10.4.1.jar"
+  },
+  {
+    "nombre": "Armor Statues",
+    "archivo": "ArmorStatues-v21.1.0-1.21.1-NeoForge.jar"
+  },
+  {
+    "nombre": "Cosmetic Armor Reworked",
+    "archivo": "cosmeticarmorreworked-1.21.1-v1-neoforge.jar"
+  },
+  {
+    "nombre": "Xaero's Minimap",
+    "archivo": "xaerominimap-neoforge-1.21.1-26.6.0.jar"
+  },
+  {
+    "nombre": "Xaero's World Map",
+    "archivo": "xaeroworldmap-neoforge-1.21.1-1.47.0.jar"
+  },
+  {
+    "nombre": "GuideME",
+    "archivo": "guideme-21.1.22.jar"
+  },
+  {
+    "nombre": "Framework",
+    "archivo": "framework-neoforge-1.21.1-0.13.11.jar"
+  },
+  {
+    "nombre": "Moonlight",
+    "archivo": "moonlight-1.21.1-3.9.7-neoforge.jar"
+  },
+  {
+    "nombre": "Athena",
+    "archivo": "athena-neoforge-1.21.1-4.0.6.jar"
+  },
+  {
+    "nombre": "Balm",
+    "archivo": "balm-neoforge-1.21.1-21.0.68.jar"
+  },
+  {
+    "nombre": "Cristel Lib",
+    "archivo": "cristellib-neoforge-1.21.1-3.1.7.jar"
+  },
+  {
+    "nombre": "Resourceful Lib",
+    "archivo": "resourcefullib-neoforge-1.21-3.0.12.jar"
+  },
+  {
+    "nombre": "Resourceful Config",
+    "archivo": "resourcefulconfig-neoforge-1.21-3.0.11.jar"
+  },
+  {
+    "nombre": "GeckoLib",
+    "archivo": "geckolib-neoforge-1.21.1-4.9.6.jar"
+  },
+  {
+    "nombre": "Presence Footsteps",
+    "archivo": "PresenceFootsteps-1.21.1-1.12.0-beta.1-1.21NeoForge.jar"
+  },
+  {
+    "nombre": "Sound Physics Remastered",
+    "archivo": "sound-physics-remastered-neoforge-1.21.1-1.5.5.jar"
   }
 ]
