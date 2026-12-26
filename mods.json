@@ -414,5 +414,9 @@
   {
     "nombre": "Better Combat",
     "archivo": "bettercombat-neoforge-2.4.0+1.21.1.jar"
+  },
+  {
+    "nombre": "Kotlin for Forge",
+    "archivo": "kotlinforforge-5.13.0-all.jar"
   }
 ]
